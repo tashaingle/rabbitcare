@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Instrument_Serif } from "next/font/google";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 // Used by the site header everywhere and the homepage design.
@@ -56,6 +57,7 @@ gtag("js", new Date());
 gtag("config", "${GOOGLE_TAG}");
 gtag("config", "${GOOGLE_ADS}");`}
         </Script>
+        <Analytics />
       </body>
     </html>
   );
